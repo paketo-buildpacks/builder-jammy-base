@@ -2,7 +2,7 @@
 
 ## Building
 
-`pack build pipenv-sample --buildpack docker.io/paketobuildpacks/python`
+`pack build pipenv-sample --buildpack paketo-buildpacks/python`
 
 ## Running
 
