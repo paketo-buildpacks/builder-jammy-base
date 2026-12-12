@@ -1,0 +1,24 @@
+[build]
+builder = "docker.io/paketobuildpacks/ubuntu-noble-builder-buildpackless:latest"
+exclude = [
+    "/README.md",
+]
+
+  [[build.buildpacks]]
+  uri = "docker.io/paketobuildpacks/web-servers:latest"
+
+  [[ build.env ]]
+    name="BP_NODE_RUN_SCRIPTS"
+    value="build"
+
+  [[ build.env ]]
+    name="BP_WEB_SERVER"
+    value="nginx"
+
+  [[ build.env ]]
+    name="BP_WEB_SERVER_ROOT"
+    value="build"
+
+  [[ build.env ]]
+    name="BP_WEB_SERVER_ENABLE_PUSH_STATE"
+    value="true"

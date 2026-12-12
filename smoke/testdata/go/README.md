@@ -2,7 +2,7 @@
 
 ## Building
 
-`pack build mod-sample --buildpack docker.io/paketobuildpacks/go`
+`pack build mod-sample --buildpack paketo-buildpacks/go`
 
 ## Running
 

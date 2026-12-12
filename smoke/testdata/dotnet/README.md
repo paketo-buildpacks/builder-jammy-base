@@ -2,7 +2,7 @@
 
 ## Building
 
-`pack build dotnet-runtime-sample --buildpack docker.io/paketobuildpacks/dotnet-core`
+`pack build dotnet-runtime-sample --buildpack paketo-buildpacks/dotnet-core`
 
 ## Running
 
