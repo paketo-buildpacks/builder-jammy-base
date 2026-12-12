@@ -1,0 +1,52 @@
+{
+  "builders": [
+    {
+      "name": "builder-jammy-base",
+      "path": ".",
+      "container_repository": "builder-jammy-base",
+      "test_runners": ["ubuntu-24.04"],
+      "test_data": [
+        {
+          "sample_dir": "dotnet-core/runtime",
+          "test_dir": "smoke/testdata/dotnet"
+        },
+        {
+          "sample_dir": "go/mod",
+          "test_dir": "smoke/testdata/go"
+        },
+        {
+          "sample_dir": "java/native-image/spring-boot-native-image-maven",
+          "test_dir": "smoke/testdata/java-native-image"
+        },
+        {
+          "sample_dir": "nodejs/npm",
+          "test_dir": "smoke/testdata/nodejs"
+        },
+        {
+          "sample_dir": "procfile/procfile-sample",
+          "test_dir": "smoke/testdata/procfile"
+        },
+        {
+          "sample_dir": "python/pipenv",
+          "test_dir": "smoke/testdata/python"
+        },
+        {
+          "sample_dir": "ruby/puma",
+          "test_dir": "smoke/testdata/ruby"
+        },
+        {
+          "sample_dir": "web-servers/httpd-sample",
+          "test_dir": "smoke/testdata/httpd"
+        },
+        {
+          "sample_dir": "web-servers/nginx-sample",
+          "test_dir": "smoke/testdata/nginx"
+        },
+        {
+          "sample_dir": "web-servers/react-frontend-sample",
+          "test_dir": "smoke/testdata/javascript-frontend"
+        }
+      ]
+    }
+  ]
+}
