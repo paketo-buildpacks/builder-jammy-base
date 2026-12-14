@@ -13,7 +13,7 @@ env:
 jobs:
   preparation:
     name: Preparation
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     outputs:
       builders: ${{ steps.get-builders.outputs.builders }}
       combos: ${{ steps.get_combos.outputs.combos }}
@@ -82,7 +82,7 @@ jobs:
 
   builder_files_changed:
     name: Builder Files Changed
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     needs: preparation
     outputs:
       builders_changed: ${{ steps.compare_previous_release.outputs.builders_changed }}
@@ -134,7 +134,7 @@ jobs:
 
   get_builders_info:
     name: Get Builders Info
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     needs: [preparation, builder_files_changed, smoke]
     strategy:
       matrix:
@@ -162,7 +162,7 @@ jobs:
         echo "version=${version#v}" >> "$GITHUB_OUTPUT"
 
     - name: Install Global Pack
-      uses: buildpacks/github-actions/setup-pack@91cb4574e7b781941b4e3fa950e541e4b8754b3a # v6.2.2
+      uses: buildpacks/github-actions/setup-pack@3d42c111a89b2059e8983a62f5c8203d02fe172e # v6.3.0
       with:
         pack-version: ${{ steps.pack-version.outputs.version }}
 
@@ -188,7 +188,7 @@ jobs:
 
   release:
     name: Release
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     needs: [preparation, get_builders_info]
     steps:
     - name: Checkout With History
@@ -259,7 +259,7 @@ jobs:
 
     - name: Publish Release
       id: publish
-      uses: release-drafter/release-drafter@72967cdc98ddd3160f1fc3dff619de365e137dd0 # v7.9.0
+      uses: release-drafter/release-drafter@d1a19e60e81a7e650d00a7de9277f87e439117ea # v7.11.0
       with:
         config-name: release-drafter-config.yml
         publish: true
@@ -302,7 +302,7 @@ jobs:
 
   failure:
     name: Alert on Failure
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     needs: [ smoke, release, get_builders_info, preparation ]
     if: ${{ always() && needs.smoke.result == 'failure' ||  needs.release.result == 'failure' || needs.get_builders_info.result == 'failure' || needs.preparation.result == 'failure' }}
     permissions:
