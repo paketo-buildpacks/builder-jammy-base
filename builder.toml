@@ -13,8 +13,8 @@ uri = 'docker://docker.io/paketobuildpacks/java-native-image:14.17.0'
 version = '14.17.0'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/java:22.13.0'
-version = '22.13.0'
+uri = 'docker://docker.io/paketobuildpacks/java:22.14.0'
+version = '22.14.0'
 
 [[buildpacks]]
 uri = 'docker://docker.io/paketobuildpacks/nodejs:10.19.0'
@@ -62,7 +62,7 @@ version = '14.17.0'
 [[order]]
 [[order.group]]
 id = 'paketo-buildpacks/java'
-version = '22.13.0'
+version = '22.14.0'
 
 [[order]]
 [[order.group]]
