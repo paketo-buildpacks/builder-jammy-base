@@ -72,6 +72,7 @@ func testNodejs(t *testing.T, context spec.G, it spec.S) {
 			Expect(logs).To(ContainLines(ContainSubstring("Paketo Buildpack for Node Engine")))
 			Expect(logs).To(ContainLines(ContainSubstring("Paketo Buildpack for NPM Install")))
 			Expect(logs).To(ContainLines(ContainSubstring("Paketo Buildpack for NPM Start")))
+			Expect(logs).To(ContainLines(MatchRegexp(`Selected Node Engine version \(using.*\): 26\.\d+\.\d+`)))
 		})
 	})
 }
