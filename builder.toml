@@ -9,8 +9,8 @@ uri = 'docker://docker.io/paketobuildpacks/go:4.24.1'
 version = '4.24.1'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/java-native-image:15.0.0'
-version = '15.0.0'
+uri = 'docker://docker.io/paketobuildpacks/java-native-image:15.1.0'
+version = '15.1.0'
 
 [[buildpacks]]
 uri = 'docker://docker.io/paketobuildpacks/java:23.0.0'
@@ -57,7 +57,7 @@ version = '4.24.1'
 [[order]]
 [[order.group]]
 id = 'paketo-buildpacks/java-native-image'
-version = '15.0.0'
+version = '15.1.0'
 
 [[order]]
 [[order.group]]
