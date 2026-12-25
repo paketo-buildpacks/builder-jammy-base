@@ -1,40 +1,40 @@
 description = 'Ubuntu 22.04 Jammy Jellyfish base image with buildpacks for Java, Go, .NET Core, Node.js, Python, Apache HTTPD, NGINX and Procfile'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/dotnet-core:6.0.0'
-version = '6.0.0'
+uri = 'docker://docker.io/paketobuildpacks/dotnet-core:6.1.0'
+version = '6.1.0'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/go:4.25.0'
-version = '4.25.0'
+uri = 'docker://docker.io/paketobuildpacks/go:4.25.1'
+version = '4.25.1'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/java-native-image:16.0.0'
-version = '16.0.0'
+uri = 'docker://docker.io/paketobuildpacks/java-native-image:16.1.0'
+version = '16.1.0'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/java:25.0.0'
-version = '25.0.0'
+uri = 'docker://docker.io/paketobuildpacks/java:25.1.0'
+version = '25.1.0'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/nodejs:11.2.0'
-version = '11.2.0'
+uri = 'docker://docker.io/paketobuildpacks/nodejs:11.2.1'
+version = '11.2.1'
 
 [[buildpacks]]
 uri = 'docker://docker.io/paketobuildpacks/procfile:5.15.10'
 version = '5.15.10'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/python:2.73.0'
-version = '2.73.0'
+uri = 'docker://docker.io/paketobuildpacks/python:2.74.0'
+version = '2.74.0'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/ruby:3.7.1'
-version = '3.7.1'
+uri = 'docker://docker.io/paketobuildpacks/ruby:4.0.0'
+version = '4.0.0'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/web-servers:5.0.0'
-version = '5.0.0'
+uri = 'docker://docker.io/paketobuildpacks/web-servers:5.1.0'
+version = '5.1.0'
 
 [lifecycle]
 version = '0.21.32'
@@ -42,42 +42,42 @@ version = '0.21.32'
 [[order]]
 [[order.group]]
 id = 'paketo-buildpacks/ruby'
-version = '3.7.1'
+version = '4.0.0'
 
 [[order]]
 [[order.group]]
 id = 'paketo-buildpacks/dotnet-core'
-version = '6.0.0'
+version = '6.1.0'
 
 [[order]]
 [[order.group]]
 id = 'paketo-buildpacks/go'
-version = '4.25.0'
+version = '4.25.1'
 
 [[order]]
 [[order.group]]
 id = 'paketo-buildpacks/java-native-image'
-version = '16.0.0'
+version = '16.1.0'
 
 [[order]]
 [[order.group]]
 id = 'paketo-buildpacks/java'
-version = '25.0.0'
+version = '25.1.0'
 
 [[order]]
 [[order.group]]
 id = 'paketo-buildpacks/web-servers'
-version = '5.0.0'
+version = '5.1.0'
 
 [[order]]
 [[order.group]]
 id = 'paketo-buildpacks/nodejs'
-version = '11.2.0'
+version = '11.2.1'
 
 [[order]]
 [[order.group]]
 id = 'paketo-buildpacks/python'
-version = '2.73.0'
+version = '2.74.0'
 
 [[order]]
 [[order.group]]
